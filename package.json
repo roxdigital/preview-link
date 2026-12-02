@@ -1,7 +1,7 @@
 {
   "name": "roxdigital/preview-link",
   "description": "A Statamic addon for generating preview links",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "private": true,
   "scripts": {
     "dev": "vite",
@@ -11,8 +11,8 @@
     "@statamic/cms": "file:./vendor/statamic/cms/resources/dist-package"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.0",
-    "laravel-vite-plugin": "^2.0.1",
-    "vite": "^7.1.10"
+    "@vitejs/plugin-vue": "6.0.11",
+    "laravel-vite-plugin": "2.1.0",
+    "vite": "7.3.8"
   }
 }

@@ -1,5 +1,20 @@
 # Changelog
 
+## [3.1.0] - 02-12-2026
+
+### Security
+
+- Raised minimum Statamic to `^6.31` so the addon cannot be installed alongside a Statamic 6 release affected by the advisories fixed up to and including 6.30.1.
+- Updated `vite` 7.1.10 → 7.3.8, resolving GHSA-93m4-6634-74q7, GHSA-4w7w-66w2-5vf9, GHSA-v2wj-q39q-566r, GHSA-p9ff-h696-f583, GHSA-v6wh-96g9-6wx3 and GHSA-698v-4r3x-3vcv.
+- Refreshed vulnerable transitive build dependencies: `vue`/`@vue/server-renderer` 3.5.29 → 3.5.46 (GHSA-g2v6-rqmx-r4w6), `rollup` (GHSA-mw96-cpmx-2vgc), `postcss` (GHSA-qx2v-qp2m-jg93 and related), `picomatch` (GHSA-3v7f-55p6-f55p, GHSA-c2c7-rcm5-vvqj), `nanoid` and `source-map-js`.
+
+### Changed
+
+- Updated `@vitejs/plugin-vue` 6.0.4 → 6.0.11 and `laravel-vite-plugin` 2.0.1 → 2.1.0.
+- Build dependencies are now pinned to exact versions in `package.json`.
+- Added `config.allow-plugins` for `pixelfear/composer-dist-plugin` so `composer install` works without manual interaction.
+- Rebuilt the compiled assets.
+
 ## [3.0.0] - 27-02-2026
 
 ### Changed
