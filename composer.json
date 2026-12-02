@@ -1,11 +1,11 @@
 {
   "name": "roxdigital/preview-link",
   "description": "A Statamic addon for generating preview links",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "type": "statamic-addon",
   "require": {
     "php": "^8.3",
-    "statamic/cms": "^6.0"
+    "statamic/cms": "^6.31"
   },
   "authors": [
     {
@@ -13,6 +13,11 @@
       "email": "bob@rox.nl"
     }
   ],
+  "config": {
+    "allow-plugins": {
+      "pixelfear/composer-dist-plugin": true
+    }
+  },
   "autoload": {
     "psr-4": {
       "Roxdigital\\PreviewLink\\": "src"
